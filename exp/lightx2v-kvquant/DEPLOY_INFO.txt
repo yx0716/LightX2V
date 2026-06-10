@@ -1,0 +1,4 @@
+ba61815406df5f81cfd824a11c95241c9b7ad9a7
+deployed via rsync from local Mac, branch main, untracked html viz excluded, date 2026-06-10T03:47:56Z
+patch: worldmirror attention.py flash_attn 兜底 = 本仓库分支 fix/worldmirror-flash-attn-optional @ ce9360dd
+即远端 /storage/jinyx5/repo/LightX2V 的代码 == main@ba618154 + ce9360dd(已双向 checksum 校验一致, 2026-06-10)
